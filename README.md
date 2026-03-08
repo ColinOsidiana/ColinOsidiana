@@ -26,7 +26,7 @@ Every ML project goes through two stages:
 1. **From scratch in NumPy** — implement the maths by hand, verify every gradient
 2. **With PyTorch** — rebuild using professional tools, compare results
 
-I plan document the mathematics in every repository README using LaTeX equations,
+I plan to document the mathematics in every repository README using LaTeX equations,
 sometimes you will see a scanned image or two with the actual math done by hand :)
 and practise team-grade Git: branches, PRs, CI, changelogs, and ADRs — even
 working alone.
